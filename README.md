@@ -4,6 +4,27 @@
 
 Know a resource that isn't listed below? Feel free to create a new [pull request](https://github.com/alexpate/awesome-design-systems/pulls).
 
+---
+
+## Constellation Editor (Monaco + Custom LSP)
+
+This repository now includes an interactive code editor powered by [Monaco Editor](https://microsoft.github.io/monaco-editor/) and a bespoke language service dedicated to a small "constellation" domain-specific language. The service runs inside a web worker and speaks the Language Server Protocol (LSP) to provide:
+
+- Real-time validation with diagnostics for invalid statements.
+- Hover documentation for the `star`, `link`, and `group` keywords.
+- Snippet-based completions to help author constellation descriptions quickly.
+
+### Getting started
+
+```bash
+npm install
+npm run dev
+```
+
+The development server uses Vite and will be available at the URL printed in the terminal. If installing dependencies is restricted in your environment, you can still inspect the source files in the repository root to understand how the language server integrates with Monaco.
+
+---
+
 > A design system is a collection of documentation on principles and best practices, that helps guide a team to build digital products. They are often embodied in UI libraries and pattern libraries, but can extend to include guides on other areas such as 'Voice and Tone'.
 
 ---
